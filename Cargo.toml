@@ -1,0 +1,14 @@
+[workspace]
+members = ["core", "ui"]
+resolver = "2"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+panic = "abort"
+strip = true
+
+# egui-winit с патчем: горячие клавиши работают на любой раскладке (см. vendor/egui-winit/src/lib.rs)
+[patch.crates-io]
+egui-winit = { path = "vendor/egui-winit" }

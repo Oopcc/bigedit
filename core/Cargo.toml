@@ -1,0 +1,11 @@
+[package]
+name = "bigedit-core"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+memmap2 = "0.9"
+memchr = "2"
+bytecount = "0.6"
+rayon = "1"
+regex = "1"

@@ -1,0 +1,11 @@
+[package]
+name = "bigedit"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+bigedit-core = { path = "../core" }
+eframe = { version = "0.27", default-features = false, features = ["wgpu", "default_fonts", "x11", "wayland"] }
+
+[target.'cfg(windows)'.dependencies]
+rfd = "0.14"
